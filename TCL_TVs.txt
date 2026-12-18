@@ -16,15 +16,15 @@
 ||speechs3proto2-pa.googleapis.com^
 !
 ! Currently testing. Those may break certain functionalities. If so, revert to TCL specific only.
-||on-hwlauncher-o.api.leiniao.com
-||on-hwlauncher-apps-o.api.leiniao.com
-||hwlauncher-apps-o.api.leiniao.com
-||hwsearch-o.api.leiniao.com
-||on-hwuc-conf-o.api.leiniao.com
+! ||on-hwlauncher-o.api.leiniao.com
+! ||on-hwlauncher-apps-o.api.leiniao.com
+! ||hwlauncher-apps-o.api.leiniao.com
+! ||hwsearch-o.api.leiniao.com
+! ||on-hwuc-conf-o.api.leiniao.com
 !
 ! Google Assistant
-||embeddedassistant.googleapis.com^
-||speechs3proto2-pa.googleapis.com^
+! ||embeddedassistant.googleapis.com^
+! ||speechs3proto2-pa.googleapis.com^
 !
 ! Google TV specific (PlayStore, updates and main GoogleTV functinality)
 ! connectivitycheck.gstatic.com
